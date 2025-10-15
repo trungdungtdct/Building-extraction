@@ -1,6 +1,7 @@
 # Building-extraction
-building extraction (WHU and Japan building datasets)
-We share the weight&bias by the following link:
+Building extraction using two datasets (WHU and Japan building datasets)
+
+We share the weight&bias trained on both datasets by the following link:
 
 1. WHU Building Dataset
 20% of datasets: https://drive.google.com/drive/folders/1ESEsQt67yzBN1kauwb2d-iyXRJU-7o4i?usp=sharing
@@ -15,3 +16,6 @@ We share the weight&bias by the following link:
 60% of datasets: https://drive.google.com/drive/folders/1VlFTuKEHh3tGac8a4iIklvZuHsoGHV8f?usp=sharing
 80% of datasets: https://drive.google.com/drive/folders/1KkVe69gwvcKELN_0WdgbBZ1-pde4Etd0?usp=sharing
 100% of datasets: https://drive.google.com/drive/folders/1juDnG_2flq00nNOyDoYonS81KNCtGPIg?usp=sharing
+
+3. Model for training
+   https://colab.research.google.com/drive/1dux743WksIU-81GIwpWDQ170fB5_J91G?usp=sharing
